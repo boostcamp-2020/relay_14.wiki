@@ -67,7 +67,7 @@ heroku buildpack을 `mars/create-react-app`으로 변경해야 함
 📌 Node.js 서버
 
 - url : `https://relay14-server.herokuapp.com/`
-- Config Vars 에서 mongo uri, port 설정
+- Config Vars 에서 mongo uri, port 설정 필요
 
 ### 3.3. 자연어 처리 api 서버
 
